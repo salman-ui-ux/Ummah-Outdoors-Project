@@ -1,0 +1,44 @@
+body {
+    background-color: #f4f2ed;
+    color: #2f2f2f;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.custom-navbar {
+    background-color: #3a4a3f;
+}
+
+/* Hero */
+.hero {
+    padding: 120px 20px;
+    background: linear-gradient(
+        rgba(58, 74, 63, 0.7),
+        rgba(58, 74, 63, 0.7)
+    ),
+    url('ummahoutdoors.jpeg') center/cover no-repeat;
+}
+
+.small-text {
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+/* Cards */
+.custom-card {
+    background-color: #e6dccb;
+    border: none;
+    border-radius: 12px;
+}
+
+/* Newsletter */
+.newsletter {
+    background-color: #5f6f52;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #3a4a3f;
+    color: #e6dccb;
+}
